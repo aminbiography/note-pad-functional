@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-14-skyblue?style=for-the-badge" alt="aminbiography | Repository No. 14">
+  <img src="https://img.shields.io/badge/Development-Study--Based%20Development-purple?style=for-the-badge" alt="Study-Based Development">
+</p>
+
+---
+
 # Functional Notepad – Text Editor     
 
 A simple browser-based text editor built with HTML, CSS, JavaScript, and Bootstrap. It allows users to enter text and apply basic formatting options through interactive buttons.
