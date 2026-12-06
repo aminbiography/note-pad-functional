@@ -99,9 +99,13 @@ No additional installation or build tools are required.
 
 This repository is maintained as a practical front-end development learning project. It demonstrates how JavaScript and DOM manipulation can be used to create a functional text editor with simple formatting controls.
 
+---
+
 ## Author
 
 **Mohammad Aminul Islam**
+
+GitHub: [aminbiography](https://github.com/aminbiography/)
 
 ---
 
